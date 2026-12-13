@@ -1,0 +1,5 @@
+Specification,k,Silhouette,Stability ARI,ARI with main scenario,Effective weights,Loss-makers in most loss-prone cluster,Cramer's V / ARI with type
+"Five indicators: A, K, FR, ROA, ROE",4,0.3725522772018363,0.8364904490763656,0.4441735062060871,"{'Profitability': 20.6, 'Profitability x leverage': 21.9, 'Scale': 33.6, 'Scale x profitability': 24.0}",70,0.605 / 0.304
+"Non-redundant: A, K, ROA",4,0.346152636496606,0.835245509392159,0.4757802829877614,"{'Profitability': 29.7, 'Scale': 70.3}",47,0.499 / 0.139
+"Three dimensions: size, ROA, E/A",3,0.3507785117424559,0.9684836217961379,0.46240218242432907,"{'Capital structure': 42.1, 'Profitability': 35.8, 'Scale': 22.1}",63,0.360 / 0.023
+"Two ratios: ROA, ROE",4,0.5472009029289223,0.9565307020320107,0.5367697596902804,"{'Profitability': 50.7, 'Profitability x leverage': 49.3}",41,0.363 / 0.159
