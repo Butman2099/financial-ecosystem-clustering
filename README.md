@@ -1,5 +1,7 @@
 # Machine-learning clustering of banks and non-bank financial institutions: evidence from Ukraine
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162547.svg)](https://doi.org/10.5281/zenodo.25162547)
+
 Data and code for the article *Machine Learning-Based Clustering of Banks and Non-Bank Financial Institutions: Evidence from Ukraine* (*Banks and Bank Systems*).
 
 The study clusters 672 financial institutions supervised by the National Bank of Ukraine at the end of 2025 (59 banks, 57 insurers, 404 financial companies, 60 credit unions and 92 pawnshops) under three scenarios:
@@ -51,6 +53,10 @@ Notebooks 02 and 03 take several minutes each because every candidate number of 
 ## Data
 
 Institution-level financial reporting data (total assets, capital, net financial result, ROA, ROE) of the banks and non-bank financial institutions supervised by the National Bank of Ukraine, as of 1 January 2026: balance-sheet items at the end of 2025 and the financial result for 2025. The data were collected by the authors from the Supervisory Statistics section («Наглядова статистика») of the website of the National Bank of Ukraine: https://bank.gov.ua/ua/statistic/supervision-statist. When reusing the data, cite the National Bank of Ukraine as the original source. Two institutions with non-positive capital are excluded from the analysis (N = 672). Columns, units and the parsing rules are described in `data/DATA_DICTIONARY.md`.
+
+## Archived version
+
+Version 1.0.0 of this repository, the version used in the article, is archived in Zenodo: https://doi.org/10.5281/zenodo.25162547
 
 ## Licence
 
