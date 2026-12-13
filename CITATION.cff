@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite them as below."
+type: software
+title: "Data and code for: Machine Learning-Based Clustering of Banks and Non-Bank Financial Institutions: Evidence from Ukraine"
+version: 1.0.0
+authors:
+  - given-names: Yuliia
+    family-names: Strilchuk
+  - given-names: Vladyslav
+    family-names: Lavreniuk
+  - given-names: Andrii
+    family-names: Bielinskyi
+  - given-names: Mariia
+    family-names: Sandul
+license: MIT
+repository-code: "https://github.com/Butman2099/financial-ecosystem-clustering"
+abstract: >-
+  Python code, Jupyter notebooks, data and results that reproduce the clustering
+  of 672 banks and non-bank financial institutions supervised by the National Bank
+  of Ukraine (data as of 1 January 2026) by size, by profitability and in a
+  comprehensive scenario, together with checks of the comparability of indicators
+  across institution types.
+keywords:
+  - cluster analysis
+  - machine learning
+  - banks
+  - non-bank financial institutions
+  - financial supervision
+  - Ukraine
